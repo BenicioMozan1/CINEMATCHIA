@@ -1,0 +1,162 @@
+item_id,nome,generos,descricao
+1,Matrix,Ficção Ação,Um hacker descobre a realidade simulada e luta contra máquinas.
+2,Interestelar,Ficção Drama,Exploradores viajam pelo espaço para salvar a humanidade.
+3,Star Wars: Uma Nova Esperança,Ficção Aventura,Jedi lutam contra o Império Galáctico no espaço.
+4,Blade Runner 2049,Ficção Suspense,Um caçador de androides descobre segredos do passado.
+5,Duna,Ficção Aventura,Nobre luta por planeta deserto e especiarias vitais.
+6,A Chegada,Ficção Drama,Linguista tenta se comunicar com alienígenas que chegaram à Terra.
+7,Ex Machina,Ficção Suspense,Programador avalia inteligência artificial humanóide.
+8,Perdido em Marte,Ficção Aventura,Astronauta luta para sobreviver sozinho em Marte.
+9,Avatar,Ficção Ação,Humano se infiltra em tribo alienígena e se apaixona.
+10,De Volta para o Futuro,Ficção Comédia,Jovem viaja no tempo para os anos 50 em um carro.
+11,Toy Story,Animação Aventura,Brinquedos ganham vida quando humanos não estão vendo.
+12,Coco,Animação Fantasia,Menino visita terra dos mortos para encontrar músico.
+13,Shrek,Animação Comédia,Ogro e burro falante resgatam princesa de dragão.
+14,Procurando Nemo,Animação Aventura,Peixe cruza oceano para achar filho perdido.
+15,Divertida Mente,Animação Comédia,Emoções controlam a mente de uma garota.
+16,O Rei Leão,Animação Drama,Leão jovem foge após morte do pai e retorna para reinar.
+17,Homem-Aranha no Aranhaverso,Animação Ação,Várias versões do herói se unem em dimensões paralelas.
+18,Os Incríveis,Animação Ação,Família de heróis sai da aposentadoria para salvar mundo.
+19,A Viagem de Chihiro,Animação Fantasia,Garota trabalha em casa de banhos para espíritos.
+20,Wall-E,Animação Ficção,Robô solitário limpa a Terra e acha amor no espaço.
+21,O Poderoso Chefão,Crime Drama,Saga de família mafiosa e poder no crime organizado.
+22,Pulp Fiction,Crime Drama,Histórias de violência e redenção de criminosos.
+23,Cidade de Deus,Crime Drama,Vida no tráfico de drogas no Rio de Janeiro.
+24,Clube da Luta,Drama Suspense,Homens criam clube de luta clandestino contra o sistema.
+25,Coringa,Drama Crime,Comediante falido enlouquece e causa caos na cidade.
+26,John Wick,Ação Suspense,Assassino vinga morte de cachorro contra máfia.
+27,Batman: O Cavaleiro das Trevas,Ação Crime,Herói luta contra o caos causado pelo Coringa.
+28,Seven,Crime Suspense,Detetives caçam serial killer baseado nos sete pecados.
+29,Os Bons Companheiros,Crime Drama,Ascensão e queda de mafiosos em Nova York.
+30,Scarface,Crime Ação,Imigrante se torna poderoso chefão do tráfico em Miami.
+31,O Iluminado,Terror Suspense,Escritor enlouquece em hotel isolado na neve.
+32,Psicose,Terror Suspense,Secretária se hospeda em motel com dono perturbado.
+33,Corra!,Terror Suspense,Jovem visita família da namorada e descobre segredo sombrio.
+34,O Exorcista,Terror Drama,Padres tentam salvar menina possuída por demônio.
+35,It: A Coisa,Terror Fantasia,Crianças enfrentam palhaço assassino que muda de forma.
+36,Hereditário,Terror Drama,Família lida com segredos ancestrais e cultos malignos.
+37,Invocação do Mal,Terror Suspense,Investigadores paranormais ajudam família assombrada.
+38,Alien,Terror Ficção,Tripulação espacial é caçada por criatura mortal.
+39,Silêncio dos Inocentes,Suspense Crime,Agente entrevista canibal para pegar outro assassino.
+40,Jogos Mortais,Terror Suspense,Vítimas presas em armadilhas mortais testam vontade de viver.
+41,Titanic,Romance Drama,Jovem casal se apaixona em navio que vai afundar.
+42,La La Land,Romance Musical,Músico e atriz tentam equilibrar amor e carreira.
+43,O Diário de uma Paixão,Romance Drama,História de amor lida por idoso para esposa com Alzheimer.
+44,Orgulho e Preconceito,Romance Drama,Jovem aristocrata lida com classes sociais e amor.
+45,Simplesmente Amor,Romance Comédia,Várias histórias de amor se cruzam no Natal.
+46,"Se Beber, Não Case!",Comédia Aventura,Amigos buscam noivo perdido após despedida de solteiro.
+47,As Branquelas,Comédia Crime,Agentes do FBI se disfarçam de herdeiras loiras.
+48,Meninas Malvadas,Comédia Escola,Garota nova enfrenta grupo popular da escola.
+49,Superbad,Comédia Adolescente,Amigos tentam comprar bebida para festa antes da faculdade.
+50,Um Lugar Chamado Notting Hill,Romance Comédia,Dono de livraria se apaixona por estrela de cinema.
+51,A Lista de Schindler,Drama Guerra,Empresário salva judeus durante o Holocausto nazista.
+52,O Resgate do Soldado Ryan,Guerra Ação,Soldados buscam paraquedista atrás das linhas inimigas.
+53,Forrest Gump,Drama Comédia,Homem simples vive momentos históricos importantes.
+54,Gladiador,Ação Drama,General romano vira escravo e busca vingança na arena.
+55,Parasita,Drama Suspense,Família pobre se infiltra na vida de família rica.
+56,12 Homens e uma Sentença,Drama Tribunal,Jurado tenta convencer outros da inocência de réu.
+57,Coração Valente,Guerra Ação,Guerreiro escocês lidera revolta pela independência.
+58,O Pianista,Drama Guerra,Músico judeu luta para sobreviver em Varsóvia destruída.
+59,Green Book,Drama Biografia,Pianista negro e motorista branco viajam pelo sul racista.
+60,Sociedade dos Poetas Mortos,Drama Escola,Professor inspira alunos a viverem intensamente.
+61,A Origem,Ficção Ação,Ladrão que rouba informações ao entrar nos sonhos das pessoas.
+62,O Grande Truque,Suspense Mistério,Dois mágicos rivais competem com truques cada vez mais perigosos.
+63,Ilha do Medo,Suspense Mistério,Detetive investiga o desaparecimento de uma paciente em um hospital psiquiátrico.
+64,O Senhor dos Anéis: A Sociedade do Anel,Fantasia Aventura,Um hobbit herda um anel mágico e precisa destruí-lo para salvar o mundo.
+65,O Senhor dos Anéis: O Retorno do Rei,Fantasia Aventura,A jornada para destruir o Um Anel chega ao seu clímax em uma batalha épica.
+66,Whiplash: Em Busca da Perfeição,Drama Música,Jovem baterista é levado ao limite por um instrutor abusivo.
+67,Mad Max: Estrada da Fúria,Ação Ficção,Em um futuro pós-apocalíptico uma mulher se rebela contra um tirano com a ajuda de um andarilho.
+68,O Labirinto do Fauno,Fantasia Drama,Na Espanha fascista uma garota escapa para um mundo de fantasia sombrio e mágico.
+69,A Rede Social,Drama Biografia,A história da criação do Facebook e as batalhas legais que se seguiram.
+70,Garota Exemplar,Suspense Mistério,Homem se torna o principal suspeito quando sua esposa desaparece misteriosamente.
+71,Cisne Negro,Drama Suspense,Bailarina competitiva começa a perder o contato com a realidade.
+72,O Regresso,Aventura Drama,Explorador é deixado para morrer após ser atacado por um urso e busca vingança.
+73,O Lobo de Wall Street,Comédia Crime,A história da ascensão e queda de um corretor da bolsa de Nova York.
+74,A Grande Aposta,Drama Comédia,Grupo de investidores aposta contra o mercado imobiliário antes da crise de 2008.
+75,Spotlight: Segredos Revelados,Drama Biografia,Jornalistas investigam um escândalo de abuso infantil na Igreja Católica.
+76,Moonlight: Sob a Luz do Luar,Drama,A jornada de um jovem negro descobrindo sua identidade e sexualidade.
+77,O Grande Hotel Budapeste,Comédia Aventura,As aventuras de um concierge e seu protegido em um famoso hotel europeu.
+78,Zodíaco,Crime Mistério,Cartunista se torna um detetive amador ao tentar descobrir a identidade do Assassino do Zodíaco.
+79,Amnésia,Suspense Mistério,Homem com perda de memória recente tenta caçar o assassino de sua esposa.
+80,Oldboy,Ação Mistério,Homem é aprisionado por 15 anos e ao ser solto busca vingança.
+81,Os Suspeitos,Crime Mistério,O único sobrevivente de um massacre conta a história que levou ao crime.
+82,O Sexto Sentido,Suspense Fantasia,Psicólogo infantil tenta ajudar um menino que afirma ver pessoas mortas.
+83,Quase Famosos,Drama Comédia,Adolescente consegue um emprego para escrever sobre uma banda de rock para a revista Rolling Stone.
+84,Pequena Miss Sunshine,Comédia Drama,Família disfuncional viaja pelo país para levar sua filha a um concurso de beleza.
+85,Juno,Comédia Drama,Adolescente lida com uma gravidez não planejada e decide encontrar pais adotivos para o bebê.
+86,(500) Dias com Ela,Comédia Romance,Um jovem arquiteto relembra seu relacionamento fracassado com uma garota.
+87,Zumbilândia,Comédia Ação,Grupo de sobreviventes tenta atravessar um mundo pós-apocalíptico infestado de zumbis.
+88,Scott Pilgrim Contra o Mundo,Ação Comédia,Jovem precisa derrotar os sete ex-namorados malvados de sua nova paixão.
+89,Meu Amigo Totoro,Animação Fantasia,Duas irmãs se mudam para o campo e encontram criaturas mágicas da floresta.
+90,O Castelo Animado,Animação Fantasia,Jovem é amaldiçoada por uma bruxa e busca ajuda em um castelo mágico ambulante.
+91,Princesa Mononoke,Animação Aventura,Príncipe se envolve em uma guerra entre os deuses da floresta e os humanos.
+92,Akira,Animação Ficção,Líder de uma gangue de motoqueiros tenta salvar seu amigo que adquire poderes perigosos.
+93,Your Name,Animação Romance,Dois adolescentes trocam de corpo misteriosamente e tentam se encontrar.
+94,Klaus,Animação Comédia,Carteiro egoísta é enviado para uma cidade gelada e faz amizade com um fabricante de brinquedos.
+95,Homem-Aranha: Através do Aranhaverso,Animação Ação,Miles Morales viaja por diferentes universos e encontra outras versões do Homem-Aranha.
+96,Gato de Botas 2: O Último Pedido,Animação Aventura,Gato de Botas descobre que gastou oito de suas nove vidas e parte em busca de um desejo.
+97,A Família Mitchell e a Revolta das Máquinas,Animação Comédia,Família precisa salvar o mundo de um apocalipse de robôs durante uma viagem.
+98,007 - Operação Skyfall,Ação Espionagem,A lealdade de James Bond a M é testada quando o passado dela volta para assombrá-la.
+99,Missão: Impossível - Efeito Fallout,Ação Espionagem,Ethan Hunt e sua equipe correm contra o tempo após uma missão dar errado.
+100,Logan,Ação Drama,Em um futuro próximo um Logan cansado cuida de um Professor Xavier doente e conhece uma jovem mutante.
+101,Pantera Negra,Ação Aventura,T'Challa retorna a Wakanda para assumir o trono mas é desafiado por um antigo adversário.
+102,Vingadores: Guerra Infinita,Ação Ficção,Os Vingadores e seus aliados tentam impedir o titã Thanos de coletar as Joias do Infinito.
+103,Vingadores: Ultimato,Ação Ficção,Após eventos devastadores os heróis restantes se unem para uma última batalha contra Thanos.
+104,Guardiões da Galáxia,Ação Comédia,Grupo de desajustados intergalácticos se une para proteger a galáxia de uma ameaça.
+105,Thor: Ragnarok,Ação Comédia,Thor precisa escapar de um planeta e voltar a Asgard para impedir a destruição de seu mundo.
+106,Capitão América: O Soldado Invernal,Ação Suspense,Steve Rogers descobre uma conspiração dentro da S.H.I.E.L.D. e enfrenta um novo inimigo.
+107,Jurassic Park,Aventura Ficção,Parque temático com dinossauros clonados sai do controle após uma falha de segurança.
+108,Indiana Jones e os Caçadores da Arca Perdida,Aventura Ação,Arqueólogo aventureiro corre contra os nazistas para encontrar a lendária Arca da Aliança.
+109,Duro de Matar,Ação Suspense,Policial de Nova York tenta salvar sua esposa e outros reféns de terroristas em um arranha-céu.
+110,Velozes e Furiosos 5: Operação Rio,Ação Crime,Dominic Toretto e sua equipe planejam um grande assalto no Rio de Janeiro para comprar sua liberdade.
+111,Top Gun: Maverick,Ação Drama,Após décadas piloto de caça retorna para treinar uma nova geração de aviadores para uma missão perigosa.
+112,Homem-Aranha: Sem Volta Para Casa,Ação Aventura,A identidade do Homem-Aranha é revelada e ele pede ajuda ao Doutor Estranho causando um caos multiversal.
+113,Blade Runner: O Caçador de Androides,Ficção Suspense,Em um futuro distópico um policial caça replicantes androides que se rebelaram.
+114,2001: Uma Odisseia no Espaço,Ficção Mistério,Humanidade encontra um monólito misterioso que parece influenciar a evolução humana.
+115,Gattaca - Experiência Genética,Ficção Drama,Em uma sociedade movida pela eugenia um homem concebido naturalmente assume a identidade de outro para realizar seu sonho.
+116,O Quinto Elemento,Ficção Ação,Em um futuro colorido um motorista de táxi se envolve na busca por uma arma cósmica para salvar a Terra.
+117,Distrito 9,Ficção Ação,Alienígenas refugiados são forçados a viver em condições precárias na África do Sul.
+118,Filhos da Esperança,Ficção Drama,Em um futuro onde a humanidade se tornou infértil um burocrata precisa proteger a única mulher grávida do mundo.
+119,Minority Report: A Nova Lei,Ficção Ação,Em um futuro onde crimes podem ser previstos um policial é acusado de um futuro assassinato.
+120,Gravidade,Ficção Suspense,Dois astronautas lutam para sobreviver no espaço após um acidente destruir sua nave.
+121,No Limite do Amanhã,Ficção Ação,Soldado revive o mesmo dia de batalha repetidamente após morrer em combate contra alienígenas.
+122,O Segredo dos Seus Olhos,Suspense Drama,Oficial de justiça aposentado escreve um romance na esperança de encontrar respostas para um caso de assassinato não resolvido.
+123,Manchester à Beira-Mar,Drama,Homem é forçado a retornar à sua cidade natal para cuidar de seu sobrinho adolescente após a morte do irmão.
+124,O Fabuloso Destino de Amélie Poulain,Comédia Romance,Garçonete parisiense decide ajudar as pessoas ao seu redor e encontra o amor no processo.
+125,Bastardos Inglórios,Guerra Ação,Na França ocupada pelos nazistas um grupo de soldados judeus-americanos espalha o terror entre o Terceiro Reich.
+126,Django Livre,Faroeste Ação,Escravo liberto se une a um caçador de recompensas para resgatar sua esposa de um fazendeiro cruel.
+127,Kill Bill: Volume 1,Ação Crime,Uma ex-assassina acorda de um coma e busca vingança contra a equipe que a traiu.
+128,Kill Bill: Volume 2,Ação Crime,A jornada de vingança da Noiva continua enquanto ela caça os membros restantes de seu antigo esquadrão.
+129,Era uma Vez em... Hollywood,Comédia Drama,Ator de TV em declínio e seu dublê navegam pela indústria cinematográfica em constante mudança de 1969 em Los Angeles.
+130,Os Oito Odiados,Mistério Faroeste,Caçadores de recompensas e prisioneiros ficam presos em uma cabana durante uma nevasca e a desconfiança cresce.
+131,O Artista,Drama Romance,Na era de transição do cinema mudo para o falado um astro do cinema mudo vê sua carreira desmoronar.
+132,Quem Quer Ser um Milionário?,Drama Romance,Jovem de Mumbai relembra sua vida ao participar de um programa de TV para ganhar um grande prêmio.
+133,O Discurso do Rei,Drama Biografia,A história do Rei George VI sua ascensão ao trono e o fonoaudiólogo que o ajudou a superar a gagueira.
+134,Argo,Suspense Drama,Agente da CIA lança uma operação arriscada para resgatar seis americanos em Teerã durante a crise dos reféns no Irã.
+135,Birdman,Comédia Drama,Ator famoso por interpretar um super-herói tenta reviver sua carreira montando uma peça na Broadway.
+136,A Forma da Água,Fantasia Romance,Em um laboratório secreto durante a Guerra Fria uma zeladora solitária cria um vínculo com uma criatura anfíbia.
+137,Nomadland,Drama,Após perder tudo na Grande Recessão uma mulher embarca em uma jornada pelo oeste americano vivendo como uma nômade moderna.
+138,Tudo em Todo o Lugar ao Mesmo Tempo,Ação Comédia,Uma imigrante chinesa é arrastada para uma aventura insana onde só ela pode salvar o mundo explorando outros universos.
+139,O Menu,Suspense Comédia,Jovem casal viaja para uma ilha remota para comer em um restaurante exclusivo onde o chef preparou um menu chocante.
+140,Triângulo da Tristeza,Comédia Drama,Um cruzeiro de luxo para os super-ricos afunda deixando os sobreviventes presos em uma ilha deserta.
+141,Oppenheimer,Drama Biografia,A história do físico J. Robert Oppenheimer e seu papel no desenvolvimento da bomba atômica.
+142,Barbie,Comédia Fantasia,Após uma crise existencial Barbie sai de seu mundo perfeito para uma jornada no mundo real.
+143,Pobres Criaturas,Comédia Ficção,Uma jovem trazida de volta à vida por um cientista embarca em uma jornada de autodescoberta.
+144,Anatomia de uma Queda,Suspense Drama,Escritora é acusada do assassinato de seu marido e seu filho cego é a única testemunha.
+145,Assassinos da Lua das Flores,Crime Drama,Membros da tribo Osage são assassinados em circunstâncias misteriosas nos anos 1920 desencadeando uma grande investigação do FBI.
+146,Fale Comigo,Terror Suspense,Grupo de amigos descobre como conjurar espíritos usando uma mão embalsamada mas um deles vai longe demais.
+147,Godzilla Minus One,Ação Ficção,No Japão pós-guerra um novo terror surge na forma de um monstro gigante.
+148,Past Lives,Drama Romance,Dois amigos de infância separados após a emigração de um deles se reencontram 20 anos depois.
+149,A Sociedade da Neve,Drama Suspense,A história real do time de rugby uruguaio que sobreviveu a um acidente de avião nos Andes em 1972.
+150,Dungeons & Dragons: Honra Entre Rebeldes,Aventura Fantasia,Um ladrão e um grupo de aventureiros embarcam em uma busca épica para recuperar uma relíquia perdida.
+151,Creed: Nascido para Lutar,Drama Esporte,O filho de Apollo Creed treina com Rocky Balboa para seguir os passos de seu pai no boxe.
+152,Nasce Uma Estrela,Drama Romance,Músico experiente descobre e se apaixona por uma artista em dificuldades.
+153,Bohemian Rhapsody,Drama Biografia,A história da banda Queen e a jornada de seu vocalista Freddie Mercury.
+154,Rocketman,Musical Biografia,A jornada de transformação de um tímido pianista em uma superestrela global Elton John.
+155,Ford vs Ferrari,Ação Drama,A história da tentativa da Ford de construir um carro para derrotar a Ferrari na corrida de Le Mans de 1966.
+156,Entre Facas e Segredos,Mistério Comédia,Detetive investiga a morte do patriarca de uma família excêntrica e combativa.
+157,Jojo Rabbit,Comédia Drama,Um jovem garoto na Alemanha nazista descobre que sua mãe está escondendo uma garota judia em sua casa.
+158,1917,Guerra Drama,Dois soldados britânicos recebem uma missão impossível de entregar uma mensagem em território inimigo durante a Primeira Guerra Mundial.
+159,O Irlandês,Crime Drama,A história de um mafioso que relembra seu passado e os segredos que guardou ao longo de décadas.
+160,História de um Casamento,Drama Romance,Um diretor de teatro e sua esposa atriz lutam em um divórcio que os leva ao extremo.
+161,Roma,Drama,Um ano na vida de uma família de classe média na Cidade do México no início dos anos 1970.
